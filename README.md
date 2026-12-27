@@ -1,6 +1,6 @@
 # Habitual for Android
 
-An Android wrapper for [Habitual](https://github.com/kunal-shetty/habitTracker), a gamified habit tracker. It loads the web app in a WebView.
+An Android wrapper for [Habitual](https://github.com/kunal-shetty/habit-tracker), a gamified habit tracker. It loads the web app in a WebView.
 
 ## Features
 
